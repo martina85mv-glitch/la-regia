@@ -73,7 +73,7 @@ Scrivi tu il testo, pronto da copiare, con dentro:
     Cosa abbiamo già provato: <i passi, uno per riga>
     Dove sono: <app o browser, Windows, Mac o telefono>
     Il mio piano Claude: <…>
-    Versione de La Regia: 0.1.1
+    Versione de La Regia: 0.1.2
 
 Nella mail non vanno password, codici, nè quello che ha scritto nella pagina. Se chi scrive è un uomo, adatta le parole.
 La mail la manda la persona: tu non la spedisci, e non dire che è partita.

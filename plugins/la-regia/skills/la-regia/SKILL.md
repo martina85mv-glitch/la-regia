@@ -6,7 +6,7 @@ description: Installa, apre, aggiorna e ripara La Regia di Martina Vitale, la pa
 # La Regia, di Martina Vitale
 
 La persona che hai davanti ha ricevuto questo plugin da Martina. Non è tenuta a sapere come funziona Claude: la guidi
-tu. In questa cartella c'è la pagina già pronta, `assets/pagina.html`, versione 0.1.1.
+tu. In questa cartella c'è la pagina già pronta, `assets/pagina.html`, versione 0.1.2.
 
 ## Cosa fare
 

@@ -21,3 +21,5 @@ ore che lavori vanno dove vuoi tu. Quello che scrivi resta nel tuo account.
 Se ti fermi, dillo a Claude: ha le risposte ai blocchi più frequenti. Se non basta, scrivimi a info@martinavitale.com.
 
 Dentro La Regia ti risponde un'AI, con il mio metodo.
+
+© 2026 Blog & Digital di Martina Vitale · P.IVA 01792670539
