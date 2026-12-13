@@ -2,6 +2,9 @@
 
 La più recente in alto. Si riporta quello che c'è scritto qui, senza aggiungere niente.
 
+## 0.1.3
+Anche i riquadri sono squadrati, come i bottoni.
+
 ## 0.1.2
 I bottoni hanno lo stile del sito di Martina.
 
