@@ -1,0 +1,22 @@
+# La Regia
+
+Di Martina Vitale, Digital Coach. **Dove vanno le tue ore, e cosa fai oggi.**
+
+La Regia è una pagina tua, dentro il tuo Claude. Ci scrivi i tuoi obiettivi, ogni giorno trovi i passi da fare, e vedi se le
+ore che lavori vanno dove vuoi tu. Quello che scrivi resta nel tuo account.
+
+## Cosa ti serve
+
+- **Claude Pro o superiore.**
+- Un computer, la prima volta.
+
+## Come si installa
+
+1. In Claude apri **Personalizza → Plugin** (*Customize → Plugins*).
+2. Premi **Aggiungi → Aggiungi marketplace** (*Add → Add marketplace*) e incolla `https://github.com/martina85mv-glitch/la-regia`
+3. Accendi la sincronizzazione automatica (*Sync automatically*) e installa **La Regia**.
+4. Apri una chat nuova e scrivi: **installa La Regia**. Da lì ti guida Claude.
+
+Se ti fermi, dillo a Claude: ha le risposte ai blocchi più frequenti. Se non basta, scrivimi a info@martinavitale.com.
+
+Dentro La Regia ti risponde un'AI, con il mio metodo.

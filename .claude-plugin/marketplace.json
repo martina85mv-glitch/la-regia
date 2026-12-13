@@ -1,0 +1,14 @@
+{
+  "name": "martina-vitale",
+  "description": "Gli strumenti di Martina Vitale",
+  "owner": {
+    "name": "Martina Vitale"
+  },
+  "plugins": [
+    {
+      "name": "la-regia",
+      "source": "./plugins/la-regia",
+      "description": "Dove vanno le tue ore, e cosa fai oggi."
+    }
+  ]
+}
