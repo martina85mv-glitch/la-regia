@@ -4,7 +4,7 @@ Lo lancia ogni mattina l'attività programmata «La Regia, ogni mattina». Serve
 pubblicato una versione nuova.
 
 1. Cerca la pagina de La Regia fra i suoi artefatti e leggi `<meta name="versione-regia" content="…">`.
-2. Confrontala con la versione di questo plugin, 0.1.0.
+2. Confrontala con la versione di questo plugin, 0.1.1.
 3. **Sono uguali:** scrivi solo «La Regia è aggiornata.» e fermati. Niente riassunti, niente consigli, niente offerte.
 4. **Questa è più nuova:** non toccare ancora niente. Leggi `novita.md`, e per ogni versione che le manca dille prima cosa
    c'è di nuovo da usare, una riga per cosa. Poi chiedi: «La metto adesso? Quello che hai scritto resta dov'è.» Se in fondo

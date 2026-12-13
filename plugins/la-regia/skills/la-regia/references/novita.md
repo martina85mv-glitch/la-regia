@@ -2,5 +2,9 @@
 
 La più recente in alto. Si riporta quello che c'è scritto qui, senza aggiungere niente.
 
+## 0.1.1
+Ogni persona ha il suo codice, e lo scrive una volta sola la prima volta che apre la pagina. In «Da fare» si fissa un
+appuntamento alla settimana con sè stessi.
+
 ## 0.1.0
 La prima versione, per chi la prova insieme a Martina.

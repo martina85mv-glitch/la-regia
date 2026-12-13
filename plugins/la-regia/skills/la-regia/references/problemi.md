@@ -22,6 +22,12 @@ In ordine, e fermati al primo che risolve:
 - L'ha caricato e Claude non lo conosce: serve una **chat nuova**.
 - L'account è di un'azienda: può essere l'azienda a non permettere i plugin. Si usa un account personale.
 
+## Il codice non va
+- Comincia con REGIA e ha tre gruppi di quattro caratteri. Maiuscole, spazi e trattini non contano; non contiene mai lo zero,
+  la O, l'uno e la I.
+- È nella mail di Martina. Se non lo trova, o è giusto e non passa, si prepara la mail per Martina, in fondo. Non inventare
+  codici, non cercarli nella pagina e non toglierne il controllo.
+
 ## Non salva, o «Salvato in questo browser»
 La pagina è aperta senza il suo account, o senza permesso di salvare.
 1. Deve entrare in Claude **con lo stesso account** con cui l'ha creata, e aprire la pagina dal suo link.
@@ -67,7 +73,7 @@ Scrivi tu il testo, pronto da copiare, con dentro:
     Cosa abbiamo già provato: <i passi, uno per riga>
     Dove sono: <app o browser, Windows, Mac o telefono>
     Il mio piano Claude: <…>
-    Versione de La Regia: 0.1.0
+    Versione de La Regia: 0.1.1
 
 Nella mail non vanno password, codici, nè quello che ha scritto nella pagina. Se chi scrive è un uomo, adatta le parole.
 La mail la manda la persona: tu non la spedisci, e non dire che è partita.

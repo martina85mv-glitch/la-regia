@@ -9,6 +9,7 @@ ore che lavori vanno dove vuoi tu. Quello che scrivi resta nel tuo account.
 
 - **Claude Pro o superiore.**
 - Un computer, la prima volta.
+- **Il tuo codice personale**, quello che comincia con REGIA: è nella mail che ti ho mandato.
 
 ## Come si installa
 

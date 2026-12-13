@@ -27,7 +27,9 @@ rifatta da te: vai a `problemi.md`, «Claude non riesce a creare la pagina».
 ## 3 · Falla provare
 Dalle il link e chiedile tre cose, una alla volta:
 
-1. «Apri la pagina e tocca **Apri il mio anno**. Scrivi il tuo nome.»
+1. «Apri la pagina e tocca **Apri il mio anno**. Ti chiede il codice: è questo, copialo e premi **Apri La Regia**.» Dalle il
+   codice che comincia con REGIA, se te l'ha scritto nel messaggio; se non c'è, è nella mail di Martina. Poi: «Scrivi il
+   tuo nome.»
 2. «Guarda in fondo alla pagina: c'è scritto **Salvato nel tuo Claude**?»
 3. «Chiudi la pagina, riaprila dal link. Il nome c'è ancora?»
 
