@@ -2,6 +2,9 @@
 
 La più recente in alto. Si riporta quello che c'è scritto qui, senza aggiungere niente.
 
+## 0.1.4
+Le istruzioni per installarla seguono le schermate di oggi: c'è il passaggio «Aggiungi da una repository», e a volte il tasto per installare è un +.
+
 ## 0.1.3
 Anche i riquadri sono squadrati, come i bottoni.
 

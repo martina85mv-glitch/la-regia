@@ -14,9 +14,10 @@ In ordine, e fermati al primo che risolve:
 
 ## Il plugin non si carica
 - Non trova la voce: nell'app è **Plugin**, oppure **Personalizza → Plugin**. Dal browser: claude.ai/customize/plugins. Poi
-  **Aggiungi → Aggiungi marketplace**. In inglese: *Customize, Plugins, Add, Add marketplace*.
+  **Aggiungi → Aggiungi marketplace → Aggiungi da una repository**. In inglese: *Customize, Plugins, Add, Add marketplace*.
+  La sincronizzazione automatica la chiede subito dopo aver incollato l'indirizzo (provato da un altro account il 15/12/2026).
 - L'indirizzo non viene accettato: va copiato intero, senza spazi prima o dopo. Non serve un account GitHub.
-- La fonte c'è e il plugin no: dentro la fonte va premuto anche **Installa** su La Regia.
+- La fonte c'è e il plugin no: dentro la fonte va premuto anche **Installa** su La Regia (a volte il tasto è un **+**).
 - Ha ricevuto un file invece dell'indirizzo: **Aggiungi → Carica plugin** (*Upload plugin*). Il file non va aperto nè
   scompattato, e con il file gli aggiornamenti non arrivano da soli.
 - L'ha caricato e Claude non lo conosce: serve una **chat nuova**.
@@ -73,7 +74,7 @@ Scrivi tu il testo, pronto da copiare, con dentro:
     Cosa abbiamo già provato: <i passi, uno per riga>
     Dove sono: <app o browser, Windows, Mac o telefono>
     Il mio piano Claude: <…>
-    Versione de La Regia: 0.1.3
+    Versione de La Regia: 0.1.4
 
 Nella mail non vanno password, codici, nè quello che ha scritto nella pagina. Se chi scrive è un uomo, adatta le parole.
 La mail la manda la persona: tu non la spedisci, e non dire che è partita.
