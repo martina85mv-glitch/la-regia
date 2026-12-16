@@ -2,6 +2,9 @@
 
 La più recente in alto. Si riporta quello che c'è scritto qui, senza aggiungere niente.
 
+## 0.1.5
+Le versioni nuove arrivano da sole: ogni mattina La Regia guarda se Martina ne ha pubblicata una, e te la propone.
+
 ## 0.1.4
 Le istruzioni per installarla seguono le schermate di oggi: c'è il passaggio «Aggiungi da una repository», e a volte il tasto per installare è un +.
 

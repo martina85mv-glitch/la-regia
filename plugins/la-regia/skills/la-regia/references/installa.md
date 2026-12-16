@@ -50,7 +50,8 @@ nuova? Te lo dico, e la metti solo se vuoi.» Solo col sì crea un'attività pro
 
 Scegli quella che gira anche a computer spento, senza cartelle. Se qui non puoi crearla, falle aprire
 claude.ai/scheduled-task e dettale questi tre campi. Guarda anche che nei plugin, accanto alla fonte di Martina, sia accesa
-la sincronizzazione automatica (*Sync automatically*): senza quella la versione nuova non le arriva.
+la sincronizzazione automatica (*Sync automatically*). Anche accesa può non scattare, e non importa: il controllo del
+mattino guarda la versione nuova online e la porta lui, col suo sì.
 
 ## 6 · Prima di salutarla
 Due cose, e fermati:
