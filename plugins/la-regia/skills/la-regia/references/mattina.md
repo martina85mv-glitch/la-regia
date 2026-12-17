@@ -17,6 +17,6 @@ di Martina, e quello non sempre succede da solo. L'indirizzo di base è
    invito di Martina, riportalo per ultimo, con le sue parole.
 5. **Col sì**, segui `aggiorna.md`. Con un no o senza risposta lascia tutto com'è: lo richiedi la mattina dopo, in una riga.
 
-Se l'indirizzo online non si apre, confronta la pagina con la versione di questo plugin, 0.1.5, e prosegui dal punto
+Se l'indirizzo online non si apre, confronta la pagina con la versione di questo plugin, 0.1.6, e prosegui dal punto
 3 usando le novità di questo plugin. In fondo aggiungi una riga: «Oggi non ho potuto guardare se Martina ha pubblicato
 qualcosa di nuovo.»

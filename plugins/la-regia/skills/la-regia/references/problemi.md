@@ -49,8 +49,9 @@ La pagina è aperta senza il suo account, o senza permesso di salvare.
 - Si guarda in claude.ai/scheduled-task: deve esserci «La Regia, ogni mattina», accesa. Se manca, la ricrei con
   `installa.md`, punto 5.
 - Arriva, e dice «aggiornata» anche se Martina ha annunciato una versione nuova: il plugin è più vecchio della 0.1.5, che
-  è la prima a guardare online. In **Personalizza → Plugin** si apre la fonte di Martina e si preme **Controlla
-  aggiornamenti**, poi chat nuova. Basta una volta. Se chiede la versione, guarda in **Personalizza → Plugin**, sulla scheda
+  è la prima a guardare online. **Si aggiorna da Claude Code, non da Cowork**, dove il tasto non c'è (lo ha visto
+  Giacomo il 17/12/2026): nell'app per computer si passa alla scheda **Code**, poi **Personalizza → Plugin**, si apre la
+  fonte di Martina e si preme **Controlla aggiornamenti**. Poi chat nuova. Basta una volta. Se chiede la versione, guarda in **Personalizza → Plugin**, sulla scheda
   de La Regia: quello è il numero del plugin, e la pagina ha il suo, in cima al file.
 
 ## Calendario ed email
@@ -77,7 +78,7 @@ Scrivi tu il testo, pronto da copiare, con dentro:
     Cosa abbiamo già provato: <i passi, uno per riga>
     Dove sono: <app o browser, Windows, Mac o telefono>
     Il mio piano Claude: <…>
-    Versione de La Regia: 0.1.5
+    Versione de La Regia: 0.1.6
 
 Nella mail non vanno password, codici, nè quello che ha scritto nella pagina. Se chi scrive è un uomo, adatta le parole.
 La mail la manda la persona: tu non la spedisci, e non dire che è partita.

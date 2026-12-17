@@ -2,6 +2,9 @@
 
 La più recente in alto. Si riporta quello che c'è scritto qui, senza aggiungere niente.
 
+## 0.1.6
+Le istruzioni dicono dove si aggiorna il plugin: da Claude Code, perchè in Cowork il tasto non c'è.
+
 ## 0.1.5
 Le versioni nuove arrivano da sole: ogni mattina La Regia guarda se Martina ne ha pubblicata una, e te la propone.
 
